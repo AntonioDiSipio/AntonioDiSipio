@@ -1,6 +1,6 @@
 # Ciao, sono Antonio Di Sipio 👋
 
-Geometra in Abruzzo, appassionato di GIS e open data. Nel tempo libero sviluppo plugin open-source per QGIS dedicati alle basi cartografiche e ai dati territoriali italiani.
+Tecnico in Abruzzo, appassionato di GIS e open data. Nel tempo libero sviluppo plugin open-source per QGIS dedicati alle basi cartografiche e ai dati territoriali italiani.
 
 ## 🧩 Progetti principali
 
